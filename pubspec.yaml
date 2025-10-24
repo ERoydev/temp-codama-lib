@@ -1,0 +1,22 @@
+name: lib
+description: A sample command-line application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.9.4
+
+# Add regular dependencies here.
+
+dependencies:
+  borsh: 0.3.2
+  borsh_annotation_extended:
+    git:
+      url: https://github.com/vlady-kotsev/borsh_annotation_extended.git
+      ref: 8eb188e8220d15424c17383bd991f04facd384f9
+  solana: 0.31.2
+
+dev_dependencies:
+  build_runner: ^2.4.7
+  lints: ^3.0.0
+  test: ^1.24.0
